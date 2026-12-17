@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="abandonedcity"
+version="1.0.0"
+displayName="Abandoned City"
+description='''
+Generates huge abandoned ruined cities in the Overworld: roads, skyscrapers,
+apartment blocks, houses, shops, parks, parking lots, plazas, gas stations,
+abandoned cars, street lamps and rubble. No loot, pure atmosphere.
+'''
+
+[[dependencies.abandonedcity]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.abandonedcity]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"

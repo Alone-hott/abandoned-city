@@ -1,0 +1,7 @@
+{
+  "type": "abandonedcity:abandoned_city",
+  "biomes": "#abandonedcity:has_structure/abandoned_city",
+  "step": "top_layer_modification",
+  "terrain_adaptation": "none",
+  "spawn_overrides": {}
+}
